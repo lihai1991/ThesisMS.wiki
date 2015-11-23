@@ -41,7 +41,9 @@ Standard: IEEE 802.15.4
 
 3. Destination processing: Fragmentation
 
-* ####Address Formation: 128-bit addresses by prefixing FE80::
+* ####Address Formation: 
+
+128-bit addresses by prefixing FE80::
 
 * ####Header compression:
 
