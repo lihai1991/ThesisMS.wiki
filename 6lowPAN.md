@@ -47,3 +47,8 @@ Standard: IEEE 802.15.4
 
 1. HC1+HC2 header for link-local IPv6 addresses
 2. IPHC compression for all IPv6 addresses
+
+##Reference:
+* http://www.eecs.berkeley.edu/~culler/WEI/lectures/L6-6LoWPAN.ppt
+* http://www.ti.com/lsds/ti/wireless_connectivity/6lowpan/overview.page
+* http://www.cse.wustl.edu/~jain/cse570-13/ftp/m_19lpn.pdf
