@@ -10,7 +10,7 @@ The Internet Protocol could and should be applied even to the smallest devices, 
 
 Standard: IEEE 802.15.4
 
-##Advantage of IP:
+##Advantages of IP:
 * Extensive interoperability
 
 – Other wireless embedded 802.15.4 network devices
