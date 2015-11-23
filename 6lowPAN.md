@@ -33,7 +33,7 @@ Standard: IEEE 802.15.4
 ![Structure of 6lowPAN](http://www.ti.com/lsds/media/images/wireless_connectivity/20979_6LowPan_mesh.jpg)
 
 ##Features:
-* ####3 New Headers:
+* 3 New Headers:
 
 1. Mesh addressing: Intermediate addresses
 
@@ -41,11 +41,11 @@ Standard: IEEE 802.15.4
 
 3. Destination processing: Fragmentation
 
-* ####Address Formation: 
+* Address Formation: 
 
 128-bit addresses by prefixing FE80::
 
-* ####Header compression:
+* Header compression:
 
 1. HC1+HC2 header for link-local IPv6 addresses
 2. IPHC compression for all IPv6 addresses
